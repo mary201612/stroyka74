@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ремонт квартир и помещений в Челябинске — смета за день, договор, гарантия | Строительные работы</title>
+<meta name="description" content="Ремонт квартир под ключ, отделка, черновые работы и ремонт коммерческих помещений в Челябинске. Бесплатный замер, смета за 1 день, фиксированная цена в договоре, гарантия 2 года. Тел. +7 900 021-88-83.">
+<meta name="keywords" content="ремонт квартир челябинск, ремонт под ключ челябинск, отделка квартир, черновые работы, ремонт офисов челябинск, общестроительные работы">
+<meta property="og:title" content="Ремонт квартир и помещений в Челябинске — смета за день">
+<meta property="og:description" content="Ремонт под ключ, отделка, черновые работы, коммерческие помещения. Бесплатный замер, фиксированная смета, гарантия 2 года.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏗</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "Строительные работы в Челябинске",
+  "description": "Ремонт квартир под ключ, отделка, черновые работы и ремонт коммерческих помещений в Челябинске. Смета за 1 день, договор, гарантия 2 года.",
+  "telephone": "+7-900-021-88-83",
+  "priceRange": "от 2 000 ₽/м²",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Худякова, 4",
+    "addressLocality": "Челябинск",
+    "postalCode": "454000",
+    "addressCountry": "RU"
+  },
+  "areaServed": { "@type": "City", "name": "Челябинск" },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "09:00",
+    "closes": "20:00"
+  }],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ремонт квартир под ключ" }, "priceCurrency": "RUB", "description": "от 6 500 ₽ за м²" },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Отделка и черновые работы" }, "priceCurrency": "RUB", "description": "от 2 000 ₽ за м²" },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ремонт коммерческих помещений" }, "priceCurrency": "RUB", "description": "от 4 000 ₽ за м²" }
+  ]
+}
+</script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --ink:#0F172A; --ink2:#1E293B; --muted:#64748B; --line:#E2E8F0;
+    --bg:#F8FAFC; --white:#fff; --accent:#F59E0B; --accent-dark:#B45309;
+    --green:#059669; --radius:16px;
+  }
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    color:var(--ink); background:var(--white); line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+  a{color:inherit;text-decoration:none}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    background:var(--accent);color:#1a1205;font-weight:800;font-size:16px;
+    padding:15px 26px;border-radius:12px;border:0;cursor:pointer;
+    transition:transform .12s ease, box-shadow .12s ease;
+    box-shadow:0 6px 20px rgba(245,158,11,.35);
+  }
+  .btn:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(245,158,11,.45)}
+  .btn--ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line);box-shadow:none;font-weight:700}
+  .btn--ghost:hover{border-color:var(--ink);box-shadow:none}
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  }
+  .hdr{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:17px;letter-spacing:-.02em}
+  .logo__mark{
+    width:38px;height:38px;border-radius:10px;background:var(--ink);color:var(--accent);
+    display:grid;place-items:center;font-size:19px;flex:0 0 auto;
+  }
+  .logo__sub{display:block;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:0}
+  .hdr__right{display:flex;align-items:center;gap:18px}
+  .hdr__phone{font-weight:800;font-size:17px;white-space:nowrap}
+  .hdr__phone small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+  .hdr .btn{padding:12px 20px;font-size:15px}
+  @media (max-width:820px){
+    .hdr__right .hdr__phone{display:none}
+    .hdr .btn{padding:11px 16px;font-size:14px}
+    .logo{font-size:15px}
+    .logo__sub{font-size:11px}
+  }
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(900px 420px at 88% -10%, rgba(245,158,11,.16), transparent 60%),
+      linear-gradient(180deg,#0F172A 0%, #131F36 100%);
+    color:#fff;padding:64px 0 72px;position:relative;overflow:hidden;
+  }
+  .hero__grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+  .tag{
+    display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);color:#FDE68A;font-size:13px;font-weight:700;
+    padding:7px 14px;border-radius:999px;margin-bottom:22px;
+  }
+  .dot{width:7px;height:7px;border-radius:50%;background:#34D399;box-shadow:0 0 0 3px rgba(52,211,153,.2)}
+  h1{font-size:46px;line-height:1.12;letter-spacing:-.03em;font-weight:900}
+  h1 mark{background:none;color:var(--accent)}
+  .hero__lead{font-size:18px;color:#CBD5E1;margin-top:22px;max-width:560px}
+  .hero__points{display:grid;gap:12px;margin-top:28px}
+  .hero__point{display:flex;gap:11px;align-items:flex-start;font-size:15.5px;color:#E2E8F0}
+  .hero__point svg{flex:0 0 auto;margin-top:3px;color:var(--green)}
+  .hero__stats{display:flex;gap:28px;margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);flex-wrap:wrap}
+  .stat b{display:block;font-size:26px;font-weight:900;letter-spacing:-.02em}
+  .stat span{font-size:13px;color:#94A3B8}
+
+  /* form card */
+  .card-form{
+    background:#fff;color:var(--ink);border-radius:20px;padding:26px;
+    box-shadow:0 24px 60px rgba(2,6,23,.35);
+  }
+  .card-form h2{font-size:21px;font-weight:900;letter-spacing:-.02em}
+  .card-form p.hint{font-size:14px;color:var(--muted);margin:6px 0 18px}
+  .field{margin-bottom:12px}
+  .field label{display:block;font-size:13px;font-weight:700;color:var(--ink2);margin-bottom:6px}
+  .field input,.field select,.field textarea{
+    width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:11px;
+    font-size:15px;font-family:inherit;color:var(--ink);background:#fff;transition:border-color .15s;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--accent)}
+  .field textarea{resize:vertical;min-height:64px}
+  .card-form .btn{width:100%;margin-top:6px}
+  .policy{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--muted);margin-top:10px}
+  .policy input{margin-top:3px}
+  .msg{display:none;margin-top:10px;font-size:14px;font-weight:700;padding:11px 12px;border-radius:10px}
+  .msg.ok{display:block;background:#ECFDF5;color:#065F46;border:1px solid #A7F3D0}
+  .msg.err{display:block;background:#FEF2F2;color:#991B1B;border:1px solid #FECACA}
+  .hp{position:absolute;left:-9999px;opacity:0;height:0;width:0;overflow:hidden}
+
+  /* sections */
+  section{padding:76px 0}
+  .sec-head{max-width:640px;margin-bottom:38px}
+  .kicker{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:10px}
+  h2.sec{font-size:34px;line-height:1.18;letter-spacing:-.025em;font-weight:900}
+  .sec-lead{color:var(--muted);font-size:16.5px;margin-top:12px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .svc{
+    border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:#fff;
+    transition:border-color .15s, transform .15s, box-shadow .15s;
+  }
+  .svc:hover{border-color:#CBD5E1;transform:translateY(-2px);box-shadow:0 14px 30px rgba(15,23,42,.07)}
+  .svc__ico{width:44px;height:44px;border-radius:12px;background:#FEF3C7;color:var(--accent-dark);display:grid;place-items:center;font-size:21px;margin-bottom:16px}
+  .svc h3{font-size:19px;font-weight:900;letter-spacing:-.01em;margin-bottom:8px}
+  .svc p{color:var(--muted);font-size:15px}
+  .svc__price{margin-top:16px;font-weight:800;font-size:16px;color:var(--ink)}
+  .svc__price span{font-weight:600;color:var(--muted);font-size:13.5px}
+
+  .alt{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  /* table */
+  .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+  .tbl th,.tbl td{padding:15px 18px;text-align:left;font-size:15.5px;border-bottom:1px solid var(--line)}
+  .tbl th{background:#F1F5F9;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:800}
+  .tbl tr:last-child td{border-bottom:0}
+  .tbl td:last-child{font-weight:800;white-space:nowrap}
+  .note{font-size:14px;color:var(--muted);margin-top:14px}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+  .step{position:relative;padding-top:44px}
+  .step::before{
+    counter-increment:s;content:counter(s);
+    position:absolute;top:0;left:0;width:32px;height:32px;border-radius:9px;
+    background:var(--ink);color:var(--accent);display:grid;place-items:center;font-weight:900;font-size:15px;
+  }
+  .step b{display:block;font-size:16px;margin-bottom:6px;letter-spacing:-.01em}
+  .step span{font-size:14.5px;color:var(--muted)}
+
+  /* list check */
+  .checks{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px;margin-top:8px}
+  .check{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
+  .check svg{flex:0 0 auto;margin-top:4px;color:var(--green)}
+
+  /* faq */
+  .faq{border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{
+    cursor:pointer;padding:20px 40px 20px 0;font-weight:800;font-size:17px;list-style:none;position:relative;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:24px;color:var(--muted);font-weight:400}
+  .faq details[open] summary::after{content:"−"}
+  .faq p{color:#334155;padding:0 0 20px;font-size:15.5px;max-width:820px}
+
+  /* cta */
+  .cta{background:linear-gradient(135deg,#0F172A,#1E293B);color:#fff;border-radius:22px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+  .cta h2{font-size:30px;line-height:1.2;letter-spacing:-.02em;font-weight:900}
+  .cta p{color:#CBD5E1;margin-top:12px;font-size:16px}
+  .cta__actions{display:flex;flex-direction:column;gap:12px}
+  .cta__actions .btn{width:100%}
+  .cta__phone{text-align:center;font-size:13px;color:#94A3B8;margin-top:2px}
+
+  footer{background:#0B1220;color:#94A3B8;padding:44px 0;font-size:14.5px}
+  .foot{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap}
+  .foot b{color:#fff;font-size:16px}
+  .foot a{color:#E2E8F0}
+  .foot__col{max-width:340px}
+  .foot__col p{margin-top:8px;line-height:1.7}
+  @media (max-width:980px){
+    .hero__grid{grid-template-columns:1fr;gap:34px}
+    h1{font-size:34px}
+    .grid3{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr;gap:22px}
+    .checks{grid-template-columns:1fr}
+    .cta{grid-template-columns:1fr;padding:30px}
+    section{padding:56px 0}
+    h2.sec{font-size:26px}
+    .hero__stats{gap:18px}
+    .stat b{font-size:22px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hdr">
+    <a class="logo" href="#top">
+      <span class="logo__mark">🏗</span>
+      <span>Строительные работы
+        <span class="logo__sub">Челябинск · ремонт и отделка</span>
+      </span>
+    </a>
+    <div class="hdr__right">
+      <a class="hdr__phone" href="tel:+79000218883">+7 (900) 021-88-83
+        <small>ежедневно 9:00–20:00</small>
+      </a>
+      <a class="btn" href="#lead">Рассчитать смету</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <div class="tag"><span class="dot"></span> Бесплатный замер по Челябинску</div>
+      <h1>Ремонт квартир и помещений — <mark>смета за 1 день</mark>, договор и гарантия</h1>
+      <p class="hero__lead">
+        Ремонт под ключ, отделка, черновые работы и коммерческие помещения.
+        Считаем по факту замера, фиксируем цену в договоре и не поднимаем её по ходу работ.
+      </p>
+      <div class="hero__points">
+        <div class="hero__point">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>Смета бесплатно за 1 день — с объёмами и материалами построчно</span>
+        </div>
+        <div class="hero__point">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>Оплата по этапам: приняли этап — оплатили этап</span>
+        </div>
+        <div class="hero__point">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>Свои бригады: отделочники, электрики, сантехники — без случайных людей</span>
+        </div>
+      </div>
+      <div class="hero__stats">
+        <div class="stat"><b>1 день</b><span>на смету после замера</span></div>
+        <div class="stat"><b>2 года</b><span>гарантия на работы</span></div>
+        <div class="stat"><b>0 ₽</b><span>выезд и замер</span></div>
+      </div>
+    </div>
+
+    <div class="card-form" id="lead">
+      <h2>Смета за 1 день</h2>
+      <p class="hint">Оставьте телефон — позвоним, зададим 3 вопроса и договоримся о замере.</p>
+      <form id="leadForm" novalidate>
+        <input class="hp" type="text" name="website_url" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field">
+          <label for="svc">Что нужно сделать</label>
+          <select id="svc" name="condition">
+            <option>Ремонт квартиры под ключ</option>
+            <option>Отделка и черновые работы</option>
+            <option>Ремонт коммерческого помещения</option>
+            <option>Санузел под ключ</option>
+            <option>Пока не знаю — нужен совет</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="area">Площадь, м² (если знаете)</label>
+          <input id="area" type="text" name="area" inputmode="numeric" placeholder="Например, 45" maxlength="6">
+        </div>
+        <div class="field">
+          <label for="phone">Телефон</label>
+          <input id="phone" type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+        </div>
+        <button class="btn" type="submit">Получить смету</button>
+        <div class="msg" id="msg"></div>
+        <label class="policy">
+          <input type="checkbox" name="policy" checked required>
+          <span>Согласен с <a href="/privacy.html" style="text-decoration:underline">политикой конфиденциальности</a></span>
+        </label>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Что делаем</div>
+      <h2 class="sec">Три направления — от чернового этапа до готового помещения</h2>
+      <p class="sec-lead">Берём объект целиком или отдельный этап. Если нужна только часть работ — считаем её отдельно.</p>
+    </div>
+    <div class="grid3">
+      <div class="svc">
+        <div class="svc__ico">🏠</div>
+        <h3>Ремонт квартир под ключ</h3>
+        <p>От демонтажа до установки розеток и плинтусов. Один договор на весь ремонт, один ответственный за результат.</p>
+        <div class="svc__price">от 6 500 ₽/м² <span>работы</span></div>
+      </div>
+      <div class="svc">
+        <div class="svc__ico">🧱</div>
+        <h3>Отделка и черновые работы</h3>
+        <p>Стяжка, штукатурка, электрика, сантехника, плитка, малярка. Можно заказать только черновой этап.</p>
+        <div class="svc__price">от 2 000 ₽/м² <span>работы</span></div>
+      </div>
+      <div class="svc">
+        <div class="svc__ico">🏢</div>
+        <h3>Коммерческие помещения</h3>
+        <p>Офисы, магазины, кабинеты. Работаем с юрлицами: договор, безнал, закрывающие документы.</p>
+        <div class="svc__price">от 4 000 ₽/м² <span>работы</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Цены</div>
+      <h2 class="sec">Ориентиры по стоимости работ</h2>
+      <p class="sec-lead">Цены за работу, без стоимости материалов. Точная сумма — после замера, в смете по каждому пункту.</p>
+    </div>
+    <table class="tbl">
+      <tr><th>Виды работ</th><th>Цена</th></tr>
+      <tr><td>Черновые работы: демонтаж, стяжка, штукатурка</td><td>от 2 000 ₽/м²</td></tr>
+      <tr><td>Косметический ремонт: обои, покраска, полы</td><td>от 3 500 ₽/м²</td></tr>
+      <tr><td>Отделка «под чистовую»</td><td>от 4 500 ₽/м²</td></tr>
+      <tr><td>Ремонт квартиры под ключ, стандарт</td><td>от 6 500 ₽/м²</td></tr>
+      <tr><td>Ремонт квартиры под ключ, комфорт</td><td>от 9 000 ₽/м²</td></tr>
+      <tr><td>Коммерческие помещения, офисы и магазины</td><td>от 4 000 ₽/м²</td></tr>
+      <tr><td>Санузел под ключ (с плиткой и разводкой)</td><td>от 65 000 ₽</td></tr>
+      <tr><td>Электрика под ключ, однокомнатная квартира</td><td>от 25 000 ₽</td></tr>
+    </table>
+    <p class="note">Цены ориентировочные: зависят от состояния помещения, объёма и материалов. Итоговая смета фиксируется в договоре и не меняется без вашего согласия на дополнительные работы.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Как работаем</div>
+      <h2 class="sec">Пять шагов от звонка до готового ремонта</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><b>Заявка</b><span>Звонок или форма. Отвечаем в рабочее время, задаём 3 вопроса.</span></div>
+      <div class="step"><b>Замер</b><span>Приезжаем бесплатно, обмеряем, фотографируем, слушаем пожелания.</span></div>
+      <div class="step"><b>Смета и договор</b><span>За 1 день — смета построчно, сроки, порядок оплаты. Подписываем договор.</span></div>
+      <div class="step"><b>Работы по этапам</b><span>Каждый этап сдаём и показываем фотоотчёт. Оплата по факту этапа.</span></div>
+      <div class="step"><b>Приёмка и гарантия</b><span>Проверяем вместе, устраняем замечания. Гарантия 2 года на работы.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Что входит в ремонт под ключ</div>
+      <h2 class="sec">Полный цикл, без «это не мы делаем»</h2>
+      <p class="sec-lead">Один подрядчик на всё: не придётся искать отдельно электрика, плиточника и того, кто вывезет мусор.</p>
+    </div>
+    <div class="checks">
+      <div class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg><span>Демонтаж и вывоз строительного мусора</span></div>
+      <div class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg><span>Электрика: разводка, щиток, розетки, свет</span></div>
+      <div class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg><span>Сантехника: разводка, установка приборов</span></div>
+      <div class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg><span>Стяжка пола и штукатурка стен</span></div>
+      <div class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg><span>Плитка, обои, покраска, натяжные потолки</span></div>
+      <div class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg><span>Установка дверей, плинтусов, фурнитуры</span></div>
+      <div class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg><span>Закупка и доставка материалов — по вашему списку или нашему</span></div>
+      <div class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg><span>Финальная уборка перед сдачей</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Вопросы</div>
+      <h2 class="sec">Отвечаем прямо</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Сколько стоит ремонт квартиры под ключ?</summary>
+        <p>Ориентир — от 6 500 ₽ за м² работ. Квартира 45 м² «под ключ» — примерно от 290 000 ₽ за работу, материалы отдельно. Точная сумма считается по смете после замера: на цену сильно влияет состояние — есть ли стяжка, что с электрикой, сколько перегородок.</p>
+      </details>
+      <details>
+        <summary>Сколько времени идёт ремонт?</summary>
+        <p>Косметический ремонт однокомнатной квартиры — 3–4 недели. Ремонт под ключ 45–60 м² — 6–8 недель. Срок фиксируем в договоре и указываем этапы: задержка по нашей вине — скидка по договору.</p>
+      </details>
+      <details>
+        <summary>Кто покупает материалы?</summary>
+        <p>Как удобнее. Можно купить самим по нашему списку с ценами — тогда вы видите закупку и чеки. Можно купить через нас по закупочным ценам. В смете материалы всегда идут отдельной строкой, наценку не прячем.</p>
+      </details>
+      <details>
+        <summary>Можно оплачивать частями?</summary>
+        <p>Да. Оплата по этапам: сдали этап — оплатили этап. Аванс только на первый этап и материалы. Всю сумму вперёд не берём.</p>
+      </details>
+      <details>
+        <summary>Работаете с организациями?</summary>
+        <p>Да. Ремонт офисов, магазинов, кабинетов: договор с юрлицом или ИП, безналичный расчёт, закрывающие документы, акты по этапам.</p>
+      </details>
+      <details>
+        <summary>Что с гарантией?</summary>
+        <p>2 года на выполненные работы. Если что-то проявилось — приезжаем и устраняем за свой счёт. Гарантия прописана в договоре, а не «на словах».</p>
+      </details>
+      <details>
+        <summary>Замер правда бесплатный?</summary>
+        <p>Да, выезд и замер по Челябинску бесплатно и ни к чему не обязывает. Даже если решите не делать ремонт — смета останется у вас.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Сколько стоит ремонт квартиры под ключ?", "acceptedAnswer": { "@type": "Answer", "text": "Ориентир — от 6 500 ₽ за м² работ. Квартира 45 м² под ключ — примерно от 290 000 ₽ за работу, материалы отдельно. Точная сумма считается по смете после замера." } },
+    { "@type": "Question", "name": "Сколько времени идёт ремонт?", "acceptedAnswer": { "@type": "Answer", "text": "Косметический ремонт однокомнатной квартиры — 3–4 недели. Ремонт под ключ 45–60 м² — 6–8 недель. Сроки фиксируются в договоре по этапам." } },
+    { "@type": "Question", "name": "Кто покупает материалы?", "acceptedAnswer": { "@type": "Answer", "text": "По вашему выбору: самостоятельно по нашему списку или через нас по закупочным ценам. Материалы всегда отдельной строкой в смете." } },
+    { "@type": "Question", "name": "Можно оплачивать частями?", "acceptedAnswer": { "@type": "Answer", "text": "Да, оплата по этапам: этап сдан — этап оплачен. Аванс только на первый этап и материалы." } },
+    { "@type": "Question", "name": "Работаете с организациями?", "acceptedAnswer": { "@type": "Answer", "text": "Да, ремонт офисов, магазинов и кабинетов: договор с юрлицом, безналичный расчёт, закрывающие документы." } },
+    { "@type": "Question", "name": "Что с гарантией?", "acceptedAnswer": { "@type": "Answer", "text": "2 года на выполненные работы, гарантия прописана в договоре." } },
+    { "@type": "Question", "name": "Замер правда бесплатный?", "acceptedAnswer": { "@type": "Answer", "text": "Да, выезд и замер по Челябинску бесплатны и ни к чему не обязывают." } }
+  ]
+}
+</script>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>Посчитаем ваш ремонт за 1 день</h2>
+        <p>Скажите площадь и что хотите сделать — назовём вилку сразу по телефону, точную сумму дадим после замера.</p>
+      </div>
+      <div class="cta__actions">
+        <a class="btn" href="tel:+79000218883">Позвонить: +7 (900) 021-88-83</a>
+        <a class="btn btn--ghost" href="#lead" style="background:#fff">Оставить заявку на смету</a>
+        <div class="cta__phone">Ежедневно 9:00–20:00 · выезд по Челябинску бесплатно</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot__col">
+      <b>Строительные работы в Челябинске</b>
+      <p>Ремонт квартир под ключ, отделка, черновые работы, коммерческие помещения. Работаем по договору, с фиксированной сметой и гарантией.</p>
+    </div>
+    <div class="foot__col">
+      <b>Контакты</b>
+      <p>
+        <a href="tel:+79000218883">+7 (900) 021-88-83</a><br>
+        г. Челябинск, ул. Худякова, 4<br>
+        Ежедневно 9:00–20:00
+      </p>
+    </div>
+    <div class="foot__col">
+      <b>Реквизиты</b>
+      <p>ИП Попов А.А.<br><a href="/privacy.html">Политика конфиденциальности</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // маска телефона
+  var ph = document.getElementById('phone');
+  ph.addEventListener('input', function(){
+    var d = this.value.replace(/\D/g,'');
+    if (!d) { this.value=''; return; }
+    if (d[0]==='8' || d[0]==='7') d = '7'+d.slice(1); else d='7'+d;
+    d = d.slice(0,11);
+    var out='+7';
+    if (d.length>1) out+=' ('+d.slice(1,4);
+    if (d.length>=5) out+=') '+d.slice(4,7);
+    if (d.length>=8) out+='-'+d.slice(7,9);
+    if (d.length>=10) out+='-'+d.slice(9,11);
+    this.value=out;
+  });
+
+  var form = document.getElementById('leadForm');
+  var msg  = document.getElementById('msg');
+  function show(t,c){ msg.textContent=t; msg.className='msg '+c; }
+
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    var digits = ph.value.replace(/\D/g,'');
+    if (digits.length !== 11) return show('Введите номер полностью — 11 цифр.', 'err');
+    var btn = form.querySelector('button[type=submit]');
+    var old = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Отправляем...';
+    var area = (form.querySelector('input[name=area]').value || '').trim();
+    var payload = {
+      form_source: 'Стройка: главная (Челябинск)',
+      website_url: form.querySelector('input[name=website_url]').value || '',
+      device_name: 'Стройка: ' + form.querySelector('select[name=condition]').value + (area ? ' · ' + area + ' м²' : ''),
+      condition: form.querySelector('select[name=condition]').value,
+      phone: ph.value,
+      photos: []
+    };
+    try{
+      var r = await fetch('https://script.google.com/macros/s/AKfycbyMx4qMQkPSdvttttlLEtDAI48TXySSoIBQVHIfd-hL9d20SKHZ_3k14u5GWWQxYN7q/exec', {method:'POST', body: JSON.stringify(payload)});
+      var j = await r.json();
+      if (!r.ok || !j.ok) throw new Error((j && j.message) || 'Ошибка');
+      form.reset();
+      show('Заявка принята. Перезвоним в рабочее время — или звоните сами: +7 (900) 021-88-83.', 'ok');
+      if (window.ym) { try { ym(113939222,'reachGoal','lead_sent'); } catch(err){} }
+    }catch(err){
+      show('Не удалось отправить. Позвоните: +7 (900) 021-88-83 — ответим сразу.', 'err');
+    }finally{
+      btn.disabled = false; btn.textContent = old;
+    }
+  });
+})();
+</script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");
+ym(113939222,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113939222" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+</body>
+</html>
