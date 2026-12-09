@@ -82,10 +82,20 @@
   .hdr .btn{padding:12px 20px;font-size:15px}
   @media (max-width:820px){
     .hdr__right .hdr__phone{display:none}
-    .hdr .btn{padding:11px 16px;font-size:14px}
+    .hdr .btn{padding:11px 16px;font-size:14px;white-space:nowrap}
     .logo{font-size:15px}
     .logo__sub{font-size:11px}
   }
+  @media (max-width:520px){
+    .hdr{gap:10px}
+    .hdr .btn{padding:10px 13px;font-size:13px}
+    .logo{font-size:14px;line-height:1.15}
+    .logo__mark{width:32px;height:32px;font-size:16px;border-radius:9px}
+    .logo__sub{font-size:10.5px}
+    .btn__full{display:none}
+    .btn__short{display:inline}
+  }
+  .btn__short{display:none}
 
   /* hero */
   .hero{
@@ -231,7 +241,7 @@
       <a class="hdr__phone" href="tel:+79000218883">+7 (900) 021-88-83
         <small>ежедневно 9:00–20:00</small>
       </a>
-      <a class="btn" href="#lead">Рассчитать смету</a>
+      <a class="btn" href="#lead"><span class="btn__full">Рассчитать смету</span><span class="btn__short">Смета</span></a>
     </div>
   </div>
 </header>
