@@ -484,3 +484,5 @@ table.price tbody tr:hover{background:#FCFDFE}
 @media (max-width:720px){
   .promo{left:12px;right:12px;bottom:84px;width:auto}
 }
+
+.mobile-menu__cta .btn--ghost{border-color:rgba(255,255,255,.35);color:#fff}
