@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /404.html
-Sitemap: https://mary201612.github.io/stroyka74/sitemap.xml
+Sitemap: https://stroyformat74.ru/sitemap.xml
